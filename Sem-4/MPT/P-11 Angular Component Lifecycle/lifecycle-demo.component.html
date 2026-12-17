@@ -1,0 +1,18 @@
+<p>lifecycle-demo works!</p>
+
+<div *ngIf="showChild">
+
+  <h3>{{ childText }}</h3>
+
+  <app-lifecycle-child
+    [childProp]="parentProp"
+    (childEvent)="onChildEvent($event)">
+  </app-lifecycle-child>
+
+</div>
+
+<button (click)="toggleChild()">
+  Toggle Child Component
+</button>
+
+<p [innerHTML]="message"></p>
