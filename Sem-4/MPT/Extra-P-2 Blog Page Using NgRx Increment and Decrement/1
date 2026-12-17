@@ -1,0 +1,6 @@
+<!-- Extra-P-2 Design a blog page for increment and decrement operation using ngrx. -->
+
+npm install @ngrx/store
+ng add @angular/material
+
+
