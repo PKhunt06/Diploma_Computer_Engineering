@@ -1,0 +1,63 @@
+<!-- P-7 Create a component to display a products list from array. the product component should display a product Id, 
+     name, purchase date, price, and image for the product and search using various pipes. -->
+
+<p>product-list works!</p>
+
+<div class="solid">
+
+  <div class="panel panel-primary">
+
+    <div class="panel-heading">
+      <h3>{{ title }}</h3>
+    </div>
+
+    <br />
+
+    <div class="panel-body">
+      <div class="table-responsive">
+
+        <!-- Search Input -->
+        <input
+          type="text"
+          placeholder="Search"
+          [(ngModel)]="searchText"
+        />
+
+        <br />
+
+        <!-- Product Table -->
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Name</th>
+              <th>Purchase Date</th>
+              <th>Price</th>
+              <th>Image</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr *ngFor="let product of products | filter:searchText">
+              <td>{{ product.id }}</td>
+              <td>{{ product.name }}</td>
+              <td>{{ product.purchaseDate | date }}</td>
+              <td>{{ product.price }}</td>
+              <td>
+                <img
+                  [src]="product.imageUrl"
+                  height="100"
+                  width="100"
+                  alt="Product Image"
+                />
+              </td>
+            </tr>
+          </tbody>
+        </table>
+
+      </div>
+    </div>
+
+  </div>
+
+</div>
