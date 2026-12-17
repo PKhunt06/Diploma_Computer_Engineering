@@ -1,0 +1,20 @@
+.product-item {
+  cursor: pointer;
+  padding: 12px;
+  border: 1px solid #ddd;
+  margin-bottom: 8px;
+  list-style: none;
+}
+
+.product-item:hover {
+  background-color: #f2f2f2;
+}
+
+h3 {
+  color: green;
+}
+
+div.solid {
+  border-style: solid;
+  padding: 15px;
+}
