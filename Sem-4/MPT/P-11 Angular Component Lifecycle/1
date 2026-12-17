@@ -1,0 +1,4 @@
+<!-- P-11 Develop page to demonstrate different methods of angular component lifecycle. -->
+
+ng generate component lifecycle-child
+ng generate component lifecycle-demo
