@@ -1,0 +1,16 @@
+<div class="solid">
+
+  <h3>Product List</h3>
+
+  <ul>
+    <li
+      *ngFor="let product of products"
+      (click)="goToProductDetails(product.id)"
+      class="product-item">
+
+      <h4>{{ product.name }}</h4>
+
+    </li>
+  </ul>
+
+</div>
