@@ -1,0 +1,127 @@
+<!-- P-9 Design component to enter faculty details like Code, Name, Email, Type, Faculty Status (Active, Inactive), 
+     Subjects Teaching (with option to add multiple subjects dynamically) using reactive form with various types of validation of form and controls. -->
+
+<form [formGroup]="facultyForm" (ngSubmit)="onSubmit()">
+
+  <!-- Code -->
+  <div>
+    <label>Code</label>
+
+    <input type="text" formControlName="code" />
+
+    <div
+      class="error"
+      *ngIf="facultyForm.get('code')?.invalid &&
+      (facultyForm.get('code')?.dirty || facultyForm.get('code')?.touched)"
+    >
+      Code is required.
+    </div>
+  </div>
+
+  <!-- Name -->
+  <div>
+    <label>Name</label>
+
+    <input type="text" formControlName="name" />
+
+    <div
+      class="error"
+      *ngIf="facultyForm.get('name')?.invalid &&
+      (facultyForm.get('name')?.dirty || facultyForm.get('name')?.touched)"
+    >
+      Name is required.
+    </div>
+  </div>
+
+  <!-- Email -->
+  <div>
+    <label>Email</label>
+
+    <input type="email" formControlName="email" />
+
+    <div
+      class="error"
+      *ngIf="facultyForm.get('email')?.invalid &&
+      (facultyForm.get('email')?.dirty || facultyForm.get('email')?.touched)"
+    >
+      Email is required.
+    </div>
+  </div>
+
+  <!-- Type -->
+  <div>
+    <label>Type</label>
+
+    <select formControlName="type">
+      <option value="">Select type</option>
+      <option value="fulltime">Full-time</option>
+      <option value="parttime">Part-time</option>
+    </select>
+
+    <div
+      class="error"
+      *ngIf="facultyForm.get('type')?.invalid &&
+      (facultyForm.get('type')?.dirty || facultyForm.get('type')?.touched)"
+    >
+      Type is required.
+    </div>
+  </div>
+
+  <!-- Status -->
+  <div>
+    <label>Status</label>
+
+    <input type="radio" formControlName="status" value="active" />
+    Active
+
+    <input type="radio" formControlName="status" value="inactive" />
+    Inactive
+
+    <div
+      class="error"
+      *ngIf="facultyForm.get('status')?.invalid &&
+      (facultyForm.get('status')?.dirty || facultyForm.get('status')?.touched)"
+    >
+      Status is required.
+    </div>
+  </div>
+
+  <!-- Subject Teaching -->
+  <div>
+    <label>Subject Teaching</label>
+
+    <select formControlName="subject">
+      <option value="">Select type</option>
+      <option value="mpt">MPT</option>
+      <option value="aoop">AOOP</option>
+      <option value="cn">CN</option>
+      <option value="ise">ISE</option>
+      <option value="iwd">IWD</option>
+    </select>
+
+    <div
+      class="error"
+      *ngIf="facultyForm.get('subject')?.invalid &&
+      (facultyForm.get('subject')?.dirty || facultyForm.get('subject')?.touched)"
+    >
+      Subject is required.
+    </div>
+  </div>
+
+  <br />
+
+  <button type="submit" [disabled]="facultyForm.invalid">
+    Submit
+  </button>
+
+  <br /><br />
+
+  <!-- Display Form Values -->
+  {{ facultyForm.value | json }}
+
+  <br />
+
+  <!-- Display Form Status -->
+  {{ facultyForm.status | json }}
+
+</form>
