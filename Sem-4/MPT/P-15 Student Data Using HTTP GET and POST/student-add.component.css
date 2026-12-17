@@ -1,0 +1,49 @@
+.registration-form {
+  width: 100%;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.invalid-feedback {
+  color: red;
+  display: block;
+}
+
+.success-feedback {
+  color: green;
+}
+
+input {
+  width: 100%;
+  padding: 8px 14px;
+  box-sizing: border-box;
+  margin-top: 5px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.button {
+  background-color: #4CAF50;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  cursor: pointer;
+}
+
+.cancel-button {
+  background-color: #777;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  margin-left: 10px;
+  cursor: pointer;
+}
