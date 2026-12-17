@@ -1,0 +1,39 @@
+<div class="container">
+
+  <h2>Student List</h2>
+
+  <table>
+
+    <thead>
+      <tr>
+        <th>Sr No.</th>
+        <th>First Name</th>
+        <th>Last Name</th>
+        <th>Admission Number</th>
+        <th>Course</th>
+        <th>Year Of Study</th>
+        <th>Reported On</th>
+        <th>College</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      <tr *ngFor="let student of students; let i = index">
+
+        <td>{{ i + 1 }}</td>
+        <td>{{ student.studentFirstName }}</td>
+        <td>{{ student.studentLastName }}</td>
+        <td>{{ student.studentRegistrationNumber }}</td>
+        <td>{{ student.studentCourse }}</td>
+        <td>{{ student.studentYearOfStudy }}</td>
+        <td>{{ student.reportingDate }}</td>
+        <td>{{ student.college }}</td>
+
+      </tr>
+
+    </tbody>
+
+  </table>
+
+</div>
