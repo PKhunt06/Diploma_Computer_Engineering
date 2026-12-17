@@ -1,0 +1,205 @@
+<!-- P-8 Design a student registration page using template driven form approach and utilize different form and controls level ng validation classes. -->
+
+<p>student-registration works!</p>
+
+<div class="registration-form">
+
+  <form
+    #registrationForm="ngForm"
+    (ngSubmit)="onSubmit(registrationForm)"
+    class="form"
+  >
+
+    <!-- Name -->
+    <div class="form-group">
+      <label for="name">Name:</label>
+
+      <input
+        type="text"
+        id="name"
+        name="name"
+        ngModel
+        required
+        minlength="2"
+        maxlength="50"
+        class="form-control"
+      />
+
+      <div
+        *ngIf="registrationForm.controls['name']?.errors?.['required']"
+        class="invalid-feedback"
+      >
+        Name is required
+      </div>
+
+      <div
+        *ngIf="registrationForm.controls['name']?.errors?.['minlength']"
+        class="invalid-feedback"
+      >
+        Name must be at least 2 characters long
+      </div>
+
+      <div
+        *ngIf="registrationForm.controls['name']?.errors?.['maxlength']"
+        class="invalid-feedback"
+      >
+        Name cannot be more than 50 characters long
+      </div>
+    </div>
+
+    <!-- Email -->
+    <div class="form-group">
+      <label for="email">Email:</label>
+
+      <input
+        type="email"
+        id="email"
+        name="email"
+        ngModel
+        required
+        email
+        class="form-control"
+      />
+
+      <div
+        *ngIf="registrationForm.controls['email']?.errors?.['required']"
+        class="invalid-feedback"
+      >
+        Email is required
+      </div>
+
+      <div
+        *ngIf="registrationForm.controls['email']?.errors?.['email']"
+        class="invalid-feedback"
+      >
+        Email must be a valid email address
+      </div>
+    </div>
+
+    <!-- Mobile Number -->
+    <div class="form-group">
+      <label for="phone">Mobile Number:</label>
+
+      <input
+        type="tel"
+        id="phone"
+        name="phone"
+        ngModel
+        required
+        pattern="^[0-9]{10}$"
+        class="form-control"
+      />
+
+      <div
+        *ngIf="registrationForm.controls['phone']?.errors?.['required']"
+        class="invalid-feedback"
+      >
+        Mobile is required
+      </div>
+
+      <div
+        *ngIf="registrationForm.controls['phone']?.errors?.['pattern']"
+        class="invalid-feedback"
+      >
+        Phone Number must be a valid 10-digit Mobile Number
+      </div>
+    </div>
+
+    <!-- Password -->
+    <div class="form-group">
+      <label for="password">Password:</label>
+
+      <input
+        type="password"
+        id="password"
+        name="password"
+        ngModel
+        required
+        minlength="8"
+        maxlength="20"
+        class="form-control"
+      />
+
+      <div
+        *ngIf="registrationForm.controls['password']?.errors?.['required']"
+        class="invalid-feedback"
+      >
+        Password is required
+      </div>
+
+      <div
+        *ngIf="registrationForm.controls['password']?.errors?.['minlength']"
+        class="invalid-feedback"
+      >
+        Password must be at least 8 characters long
+      </div>
+
+      <div
+        *ngIf="registrationForm.controls['password']?.errors?.['maxlength']"
+        class="invalid-feedback"
+      >
+        Password cannot be more than 20 characters long
+      </div>
+    </div>
+
+    <!-- Confirm Password -->
+    <div class="form-group">
+      <label for="confirmPassword">Confirm Password:</label>
+
+      <input
+        type="password"
+        id="confirmPassword"
+        name="confirmPassword"
+        ngModel
+        required
+        minlength="8"
+        maxlength="20"
+        class="form-control"
+      />
+
+      <div
+        *ngIf="registrationForm.controls['confirmPassword']?.errors?.['required']"
+        class="invalid-feedback"
+      >
+        Confirm Password is required
+      </div>
+
+      <div
+        *ngIf="registrationForm.controls['confirmPassword']?.errors?.['minlength']"
+        class="invalid-feedback"
+      >
+        Confirm Password must be at least 8 characters long
+      </div>
+
+      <div
+        *ngIf="registrationForm.controls['confirmPassword']?.errors?.['maxlength']"
+        class="invalid-feedback"
+      >
+        Confirm Password cannot be more than 20 characters long
+      </div>
+
+      <div
+        *ngIf="!passwordsMatch"
+        class="invalid-feedback"
+      >
+        Passwords do not match
+      </div>
+    </div>
+
+    <!-- Submit Button -->
+    <button
+      type="submit"
+      [disabled]="registrationForm.invalid || registrationForm.pristine"
+      class="btn btn-primary"
+    >
+      Submit
+    </button>
+
+    <!-- Success Message -->
+    <h1 class="success-feedback" *ngIf="success">
+      Data Saved Successfully
+    </h1>
+
+  </form>
+
+</div>
