@@ -1,0 +1,3 @@
+<!-- P-10 Design a page to implement Add to Cart functionality using decorators, custom properties, custom events of component communication. -->
+
+ng generate component AddToCart
