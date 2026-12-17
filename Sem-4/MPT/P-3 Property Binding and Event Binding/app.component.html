@@ -1,0 +1,21 @@
+<!-- P-3 Design a web page to utilize property binding and event binding concepts using button and textbox controls. -->
+
+<h1>Property Binding and Event Binding Examples</h1>
+
+<div>
+  <label for="name-input">Enter your name:</label>
+
+  <input
+    type="text"
+    id="name-input"
+    [(ngModel)]="name"
+  />
+
+  <br /><br />
+
+  <button (click)="greet()">Greet</button>
+</div>
+
+<div *ngIf="greeting">
+  <p>{{ greeting }}</p>
+</div>
