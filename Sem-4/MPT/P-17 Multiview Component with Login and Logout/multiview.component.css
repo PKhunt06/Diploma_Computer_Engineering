@@ -1,0 +1,48 @@
+.registration-form {
+  width: 100%;
+}
+
+.form-group {
+  margin-bottom: 10px;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.invalid-feedback {
+  color: red;
+}
+
+.success-feedback {
+  color: green;
+}
+
+input[type=text],
+input[type=password],
+input[type=email],
+input[type=number] {
+  width: 100%;
+  padding: 7px 14px;
+  display: inline-block;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+button {
+  background-color: #04AA6D;
+  color: white;
+  padding: 14px 20px;
+  margin: 8px 0;
+  border: none;
+  cursor: pointer;
+}
+
+a {
+  color: blue;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
