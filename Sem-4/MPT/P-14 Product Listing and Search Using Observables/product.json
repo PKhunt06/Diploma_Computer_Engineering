@@ -1,0 +1,39 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Lenovo Laptop",
+      "description": "This is Lenovo Laptop Product",
+      "price": 500.99,
+      "image": "assets/images/lenovo.jpg"
+    },
+    {
+      "id": "2",
+      "name": "Stainless Steel Water Bottle",
+      "description": "This is Stainless Steel Water Bottle Product",
+      "price": 20.99,
+      "image": "assets/images/bottle.jpg"
+    },
+    {
+      "id": "3",
+      "name": "Samsung Mobile",
+      "description": "This is Samsung Mobile Product",
+      "price": 300.99,
+      "image": "assets/images/mobile.jpg"
+    },
+    {
+      "id": "4",
+      "name": "Apple Smart Watch",
+      "description": "This is Apple Smart Watch Product",
+      "price": 100.99,
+      "image": "assets/images/watch.jpg"
+    },
+    {
+      "id": "5",
+      "name": "Sony Camera",
+      "description": "This is Sony Camera Product",
+      "price": 450.99,
+      "image": "assets/images/camera.jpg"
+    }
+  ]
+}
