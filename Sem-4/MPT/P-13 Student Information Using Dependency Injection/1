@@ -1,0 +1,3 @@
+<!-- P-13 Design a page to display student information using dependency Injection. -->
+
+ng g i student
