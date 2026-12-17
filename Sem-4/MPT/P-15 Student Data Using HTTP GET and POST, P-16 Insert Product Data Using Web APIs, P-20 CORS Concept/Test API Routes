@@ -1,0 +1,29 @@
+http://localhost:3000/
+
+
+POST – Insert user
+
+POST
+ http://localhost:3000/user
+
+{
+  "name": "John",
+  "email": "john@gmail.com",
+  "age": 21
+}
+
+
+
+GET – Retrieve users
+
+GET
+ http://localhost:3000/user
+
+[
+  {
+    "_id": "generated_mongodb_id",
+    "name": "John",
+    "email": "john@gmail.com",
+    "age": 21
+  }
+]
