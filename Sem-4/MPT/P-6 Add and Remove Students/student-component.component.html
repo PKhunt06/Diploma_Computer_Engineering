@@ -1,0 +1,73 @@
+<!-- P-6 Design component to perform following tasks
+     A) To Add or Remove number of students using textbox and button controls and display it in tabular structure format.
+     B) Give row level remove button option to student table and record should be deleted when click on it.. -->
+
+<p>student-component works!</p>
+
+<div class="panel-body">
+
+  <div>
+    <!-- Input for the number of students -->
+    <input
+      type="number"
+      min="0"
+      [(ngModel)]="studentCount"
+    />
+
+    <br /><br />
+
+    <button (click)="updateTable()">Update Table</button>
+  </div>
+
+  <br />
+
+  <!-- Table to display the students -->
+  <table>
+    <thead>
+      <tr>
+        <th>First Name</th>
+        <th>Last Name</th>
+        <th>Age</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let student of students; let i = index">
+
+        <td>
+          <input
+            type="text"
+            [(ngModel)]="student.fname"
+            name="fname{{ i }}"
+            placeholder="First Name"
+          />
+        </td>
+
+        <td>
+          <input
+            type="text"
+            [(ngModel)]="student.lname"
+            name="lname{{ i }}"
+            placeholder="Last Name"
+          />
+        </td>
+
+        <td>
+          <input
+            type="number"
+            [(ngModel)]="student.age"
+            name="age{{ i }}"
+            placeholder="Age"
+          />
+        </td>
+
+        <td>
+          <button (click)="removeStudent(i)">Remove</button>
+        </td>
+
+      </tr>
+    </tbody>
+  </table>
+
+</div>
