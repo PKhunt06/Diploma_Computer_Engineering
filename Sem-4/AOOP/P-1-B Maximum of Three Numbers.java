@@ -1,3 +1,5 @@
+// P-1-B Write a program in Java to find maximum of three numbers using conditional operator.
+
 import java.util.Scanner;
 
 public class MaxOfThree {
