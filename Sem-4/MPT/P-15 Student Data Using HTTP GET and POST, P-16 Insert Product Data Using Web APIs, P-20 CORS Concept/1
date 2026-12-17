@@ -1,0 +1,9 @@
+<!-- P-15 Design web page to display student data in table using HTTP GET/POST Calls from web APIs.
+     P-16 Design web page to insert product data in table using web APIs.
+     P-20 Design a page to implement CORS concept. -->
+
+
+npm init -y
+
+
+npm install express mongoose body-parser
