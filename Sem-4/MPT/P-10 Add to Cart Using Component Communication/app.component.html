@@ -1,0 +1,9 @@
+<h1>My Online Store</h1>
+
+<app-add-to-cart
+  (itemAdded)="onItemAdded($event)">
+</app-add-to-cart>
+
+<div *ngIf="addedItem">
+  {{ addedItem }} has been added to the cart!
+</div>
