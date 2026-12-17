@@ -1,0 +1,4 @@
+<!-- P-14 Develop a page for product listing and search-as-you-type using observables and web APIs from database. -->
+
+npm init -y
+npm install express cors lodash moment mysql2
