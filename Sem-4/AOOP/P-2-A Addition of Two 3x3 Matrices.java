@@ -1,3 +1,5 @@
+// P-2-A Write a program in Java to add two 3*3 matrices.
+
 import java.util.Scanner;
 
 public class Main {
