@@ -1,0 +1,31 @@
+<div class="solid">
+
+  <h4>Sales Order List</h4>
+
+  <h4>Customer ID: {{ customerId }}</h4>
+
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>DATE</th>
+        <th>AMOUNT</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let salesOrder of customerSales">
+
+        <td>{{ salesOrder.id }}</td>
+        <td>{{ salesOrder.date }}</td>
+        <td>{{ salesOrder.amount | currency:'USD' }}</td>
+
+      </tr>
+
+      <tr *ngIf="customerSales.length === 0">
+        <td colspan="3">No sales orders found.</td>
+      </tr>
+    </tbody>
+  </table>
+
+</div>
