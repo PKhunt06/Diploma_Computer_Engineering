@@ -1,0 +1,46 @@
+<div class="solid">
+
+  <h3>Product Details</h3>
+
+  <div *ngIf="product; else notFound">
+
+    <img
+      [src]="product.image"
+      [alt]="product.name"
+      width="200">
+
+    <table>
+      <tr>
+        <th>ID</th>
+        <td>{{ product.id }}</td>
+      </tr>
+
+      <tr>
+        <th>Name</th>
+        <td>{{ product.name }}</td>
+      </tr>
+
+      <tr>
+        <th>Description</th>
+        <td>{{ product.description }}</td>
+      </tr>
+
+      <tr>
+        <th>Price</th>
+        <td>{{ product.price | currency:'USD' }}</td>
+      </tr>
+    </table>
+
+  </div>
+
+  <ng-template #notFound>
+    <p>Product not found!</p>
+  </ng-template>
+
+  <br>
+
+  <button type="button" (click)="goBack()">
+    Back to Product List
+  </button>
+
+</div>
