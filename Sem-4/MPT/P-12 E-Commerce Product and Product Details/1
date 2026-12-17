@@ -1,0 +1,4 @@
+<!-- P-12 Design an e-commerce product page and product details page that displays product details when clicking on any particular product. -->
+
+ng g c product-details
+ng g c product-page
