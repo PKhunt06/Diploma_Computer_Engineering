@@ -1,0 +1,72 @@
+<div class="solid">
+
+  <div class="panel panel-primary">
+
+    <div class="panel-heading">
+      <h3>{{ title }}</h3>
+    </div>
+
+    <br>
+
+    <div class="panel-body">
+
+      <div class="table-responsive">
+
+        <input
+          type="text"
+          placeholder="Search products"
+          (keyup)="onSearch($event)"
+        >
+
+        <br>
+
+        <table>
+
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Name</th>
+              <th>Description</th>
+              <th>Price</th>
+              <th>Image</th>
+            </tr>
+          </thead>
+
+          <tbody>
+
+            <tr *ngFor="let product of products">
+
+              <td>{{ product.id }}</td>
+
+              <td>{{ product.name | uppercase }}</td>
+
+              <td>{{ product.description }}</td>
+
+              <td>{{ product.price | currency }}</td>
+
+              <td>
+                <img
+                  [src]="product.image"
+                  [alt]="product.name"
+                  height="100"
+                  width="100"
+                >
+              </td>
+
+            </tr>
+
+            <tr *ngIf="products.length === 0">
+              <td colspan="5">No products found.</td>
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
