@@ -1,0 +1,55 @@
+<!-- P-5 Design a web page to display student grading system in tabular format with alternate color style using ngSwitch, ngStyle Directives. -->
+
+<div class="panel panel-primary">
+
+  <div class="panel-heading">
+    <h1>{{ title }}</h1>
+  </div>
+
+  <br />
+  <br />
+
+  <div class="panel-body">
+    <div class="table-responsive">
+
+      <table border="1">
+        <thead>
+          <tr>
+            <th>Student Name</th>
+            <th>Maths</th>
+            <th>Science</th>
+            <th>English</th>
+            <th>Total</th>
+            <th>Grade</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr
+            *ngFor="let student of students; let i = index"
+            [ngStyle]="{
+              'background-color': i % 2 === 0 ? 'coral' : 'lightgray'
+            }"
+          >
+            <td>{{ student.name }}</td>
+            <td>{{ student.maths }}</td>
+            <td>{{ student.science }}</td>
+            <td>{{ student.english }}</td>
+            <td>{{ student.total }}</td>
+
+            <td [ngSwitch]="student.grade">
+              <span *ngSwitchCase="'A+'">A+</span>
+              <span *ngSwitchCase="'A'">A</span>
+              <span *ngSwitchCase="'B'">B</span>
+              <span *ngSwitchCase="'C'">C</span>
+              <span *ngSwitchDefault>No Grade</span>
+            </td>
+          </tr>
+        </tbody>
+
+      </table>
+
+    </div>
+  </div>
+
+</div>
