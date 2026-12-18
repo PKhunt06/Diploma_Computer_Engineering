@@ -1,0 +1,31 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFDE7"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hello World"
+        android:textSize="54sp"
+        android:textColor="#BF2FC3"
+        android:layout_marginBottom="24dp" />
+
+    <EditText
+        android:id="@+id/editText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="How are you doing?"
+        android:textColor="#1B5E20"
+        android:textColorHint="#81C784"
+        android:textSize="16sp"
+        android:background="#FFFFFF"
+        android:padding="12dp" />
+
+</LinearLayout>
