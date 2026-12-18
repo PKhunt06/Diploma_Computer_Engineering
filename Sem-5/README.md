@@ -65,9 +65,11 @@ Contains practical applications developed using Android development tools and fr
 
 ## 🚀 Internship-2
 
-**Diploma Internship-2** will be maintained in a separate GitHub repository outside this repository.
+**Project:** Car Rental System
 
-The internship project and its practical files will be added when available.
+The Diploma Internship-2 project is maintained in a separate GitHub repository outside this repository.
+
+The project focuses on developing a car rental management system.
 
 ## 🎯 Learning Outcomes
 
@@ -76,6 +78,7 @@ The internship project and its practical files will be added when available.
 - Implement basic machine learning algorithms.
 - Develop Android applications.
 - Understand mobile application components and database integration.
+- Apply programming knowledge to a real-world software project.
 
 ---
 
